@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <rect width="360" height="480" rx="16" fill="#eef4ff"/>
+  <path d="M82 112c34-10 64-5 98 18v220c-34-23-64-28-98-18V112Zm196 0c-34-10-64-5-98 18v220c34-23 64-28 98-18V112Z" stroke="#2454d6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126 170h26m-26 38h26m56-38h26m-26 38h26" stroke="#8da8e8" stroke-width="10" stroke-linecap="round"/>
+  <text x="180" y="415" fill="#667085" font-family="system-ui, sans-serif" font-size="20" text-anchor="middle">Cover unavailable</text>
+</svg>
